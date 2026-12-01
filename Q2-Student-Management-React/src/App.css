@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e8f5e9;
+}
+
+.container {
+  text-align: center;
+  margin: 40px auto;
+  padding: 20px;
+  max-width: 700px;
+  background: white;
+  border-radius: 12px;
+}
+
+h1 {
+  color: green;
+}
+
+nav {
+  margin: 20px;
+}
+
+nav a {
+  margin: 15px;
+  text-decoration: none;
+  color: blue;
+  font-weight: bold;
+}
+
+input {
+  padding: 10px;
+  margin: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+footer {
+  margin-top: 30px;
+  color: gray;
+}
